@@ -1,0 +1,36 @@
+# Mini Ludo Game
+
+## About the Project
+Mini Ludo is a simple console-based game developed using Java.
+
+## Technologies Used
+- Java
+- Scanner
+- Arrays
+- Loops
+- Conditional Statements
+
+## Features
+- Interactive console-based gameplay
+- Player movement
+- Board representation
+- Simple game logic
+
+## How to Run
+
+1. Clone the repository.
+2. Open the project folder in VS Code.
+3. Compile the Java file:
+
+```bash
+javac miniludo.java
+```
+
+4. Run the program:
+
+```bash
+java miniludo
+```
+
+## Author
+Fahmeetha
